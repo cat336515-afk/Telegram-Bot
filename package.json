@@ -1,0 +1,14 @@
+{
+  "name": "xbox-account-processor-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for processing Xbox accounts",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "express": "^4.18.2",
+    "node-telegram-bot-api": "^0.64.0"
+  }
+}
